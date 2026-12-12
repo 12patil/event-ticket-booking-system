@@ -1,0 +1,50 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.10.8, pytest-8.2.0, pluggy-1.7.0
+rootdir: D:\Event Ticket Booking System\backend
+configfile: pytest.ini
+plugins: anyio-4.3.0, asyncio-0.23.6, cov-5.0.0
+asyncio: mode=auto
+collected 38 items
+
+tests\test_auth.py .......                                               [ 18%]
+tests\test_bookings.py ................                                  [ 60%]
+tests\test_events.py ...............                                     [100%]
+
+============================== warnings summary ===============================
+venv\lib\site-packages\starlette\formparsers.py:12
+  D:\Event Ticket Booking System\backend\venv\lib\site-packages\starlette\formparsers.py:12: PendingDeprecationWarning: Please use `import python_multipart` instead.
+    import multipart
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+
+---------- coverage: platform win32, python 3.10.8-final-0 -----------
+Name                              Stmts   Miss  Cover   Missing
+---------------------------------------------------------------
+app\__init__.py                       0      0   100%
+app\core\__init__.py                  0      0   100%
+app\core\config.py                   12      0   100%
+app\core\dependencies.py             27      7    74%   31-33, 36-39
+app\core\security.py                 17      0   100%
+app\database.py                      10      2    80%   18-19
+app\main.py                          19      4    79%   15-17, 43
+app\models\__init__.py                4      0   100%
+app\models\booking.py                18      1    94%   36
+app\models\event.py                  18      1    94%   30
+app\models\user.py                   15      1    93%   26
+app\routers\__init__.py               0      0   100%
+app\routers\auth.py                  18      3    83%   17, 24, 30
+app\routers\bookings.py              21      0   100%
+app\routers\events.py                35      2    94%   61, 65
+app\schemas\__init__.py               0      0   100%
+app\schemas\auth.py                  17      0   100%
+app\schemas\booking.py               31      0   100%
+app\schemas\event.py                 56      5    91%   31, 38, 54-56
+app\seed.py                          15      8    47%   14-29
+app\services\__init__.py              0      0   100%
+app\services\auth_service.py         24     13    46%   15-32, 38-48
+app\services\booking_service.py      54     35    35%   20-23, 38-71, 81, 95-122, 128-131
+app\services\event_service.py        66     24    64%   18-21, 30-31, 41-54, 65, 85, 100, 107-116, 122-123
+---------------------------------------------------------------
+TOTAL                               477    106    78%
+
+================== 38 passed, 1 warning in 64.65s (0:01:04) ===================

@@ -16,7 +16,6 @@ htmlcov/
 .coverage
 coverage.xml
 *.cover
-test-report.txt
 
 # Alembic
 backend/alembic/versions/*.pyc
