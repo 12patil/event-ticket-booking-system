@@ -213,19 +213,19 @@ event-ticket-booking/
 ## Screenshots
 
 ### Events Dashboard
-Displays all upcoming events in a responsive card grid with category badges, venue, date, price, and available seats. The search bar supports filtering by name/venue, category, price range, and date range.
+Displays all 5 upcoming events in a responsive 3-column card grid. Each card shows the category badge (colour-coded), event name, venue, date/time, price, and available seats. The search bar at the top supports filtering by name/venue, category, price range, and date range.
 
 ![Events Dashboard](screenshots/events-dashboard.png)
 
-### Booking Modal
-Click "Book Now" on any event to open the booking modal. Enter the number of tickets to see the live total price, then confirm the booking.
-
-![Booking Modal](screenshots/booking-modal.png)
-
 ### My Bookings
-Shows the logged-in user's booking history with event details, ticket count, total price, booking date, and status badge. Confirmed bookings for future events show a Cancel button.
+Shows the logged-in user's booking history. Each booking displays the event name, venue, date/time, number of tickets, total price, booking date, and a green **Confirmed** status badge. A **Cancel** button appears on bookings where the event has not yet started.
 
 ![My Bookings](screenshots/my-bookings.png)
+
+### Booking Modal
+Opens when the user clicks **Book Now** on an event card. Shows the event name, venue, date, price per ticket, a ticket quantity input, and a live-calculated total price. The **Confirm Booking** button submits the booking to the API.
+
+![Booking Modal](screenshots/booking-modal.png)
 
 ---
 
