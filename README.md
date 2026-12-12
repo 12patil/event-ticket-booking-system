@@ -212,11 +212,20 @@ event-ticket-booking/
 
 ## Screenshots
 
-> Add screenshots of the running application here before submitting:
-> - Events dashboard
-> - Booking modal
-> - My Bookings page
-> - Admin panel
+### Events Dashboard
+Displays all upcoming events in a responsive card grid with category badges, venue, date, price, and available seats. The search bar supports filtering by name/venue, category, price range, and date range.
+
+![Events Dashboard](screenshots/events-dashboard.png)
+
+### Booking Modal
+Click "Book Now" on any event to open the booking modal. Enter the number of tickets to see the live total price, then confirm the booking.
+
+![Booking Modal](screenshots/booking-modal.png)
+
+### My Bookings
+Shows the logged-in user's booking history with event details, ticket count, total price, booking date, and status badge. Confirmed bookings for future events show a Cancel button.
+
+![My Bookings](screenshots/my-bookings.png)
 
 ---
 
